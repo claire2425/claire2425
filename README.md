@@ -1,16 +1,22 @@
 ## Hi, I'm Claire (梁曦)
 
-I'm a statistics graduate who recently completed an MSc in Data Science at University College London and is now based in Taipei, Taiwan.
+I studied statistics at National Chengchi University in Taiwan, then data science at University College London. I'm now back in Taipei.
 
-My work centres on statistical modelling, Bayesian methods and model evaluation. Most of it asks how far a model's output can be trusted.
+Most of my work is statistical modelling, Bayesian methods and testing models on real data. I like results that say how sure they are.
 
-**Featured projects:**
+### Projects
 
-- [Landslide susceptibility mapping with uncertainty quantification](https://github.com/claire2425/cox_landslide_R): MSc dissertation at UCL (R, Stan)
-- [Jourmark (逐徑)](https://github.com/claire2425/jourmark): a bilingual, local-first travel and memory app integrating journey tracking, trip planning, multi-currency expense sharing and arts & events tickets. Next.js · TypeScript · Supabase · [Live app](https://jourmark.com)
+**[Jourmark 逐徑](https://github.com/claire2425/jourmark)** ([jourmark.com](https://jourmark.com))<br>
+A travel and concert app in Chinese and English, for your journeys, trip plans, split bills and tickets. When it forecasts something, like a race time or what a trip will cost, it gives a range that was tested on public data. I designed it and built it with AI coding agents.
 
-**Tools:** R · Python · SQL · SAS · Stan
+**[Landslide susceptibility mapping with uncertainty](https://github.com/claire2425/cox_landslide_R)**<br>
+My MSc dissertation at UCL, in R and Stan. A Bayesian model estimates how noisy the expert judgements behind a landslide map are, and gives every pixel of the map a confidence value.
 
-Currently looking for roles in data science, statistical modelling and risk analytics.
+**[Scooter licence practice](https://claire2425.github.io/offline-apps/moto/)**<br>
+普通重機考照練習。題庫、模擬考和路考圖解都有，開過一次之後沒網路也能用。
 
-[LinkedIn](https://www.linkedin.com/in/hsi-liang-claire/)
+### Tools
+
+R · Python · SQL · SAS · Stan
+
+I'm interested in data science, data analysis and risk analytics. You can find me on [LinkedIn](https://www.linkedin.com/in/hsi-liang-claire/).
